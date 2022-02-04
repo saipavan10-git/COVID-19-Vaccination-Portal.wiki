@@ -1,4 +1,4 @@
-# Installing the required setup to run this project 
+# Cloning the repo
 
 Clone the repository to your local environment by the running the below command in your terminal.
 
