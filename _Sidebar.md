@@ -2,3 +2,4 @@
 ## Getting up and running
 * [Installation ](https://github.com/saipavan10-git/COVID-19-Vaccination-Portal/wiki/Installation)
 ## Documentation
+* [API Description](https://github.com/saipavan10-git/COVID-19-Vaccination-Portal/wiki/API's-used-in-Front-End-and-their-descriptions)
