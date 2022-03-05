@@ -9,7 +9,7 @@ Response format: array of JSON objects that represent all vaccination data insid
 Possible Response status: 200, 400
 
 Example: `(Status 200)`
-
+```
 [
       {
 		`ID:         id,`
@@ -19,7 +19,7 @@ Example: `(Status 200)`
 		`ZipCode:    32835,`
 	}
 ]
-
+```
 
 # Retrieve Single Vaccine (WIP front end)
 
@@ -31,7 +31,7 @@ Response format: array of JSON objects that represent single vaccination data in
 
 Possible Response status: `200, 400`
 
-
+```
 [
 {
 		`ID:         id,`
@@ -41,7 +41,7 @@ Possible Response status: `200, 400`
 		`ZipCode:    32835,`
 	}
 ]
-
+```
 
 # Post vaccination booking details
 
@@ -54,7 +54,7 @@ Response format: array of JSON objects that represent single vaccination data in
 Possible Response status: 200, 400, 404
 
 Example: (Status 200):
-
+```
 [
 {
 		`ID:         id,`
@@ -64,7 +64,7 @@ Example: (Status 200):
 		`ZipCode:    11355,`
 	}
 ]
-
+```
 
 # Server Testing
 
