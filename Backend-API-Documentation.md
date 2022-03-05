@@ -10,12 +10,14 @@ Possible Response status: 200 (OK), 400 (Bad Request), 404 (Not Found)
 
 Example: `(Status 200)`
 
-`[
-{
+```
+[
+      {
 		“Email” : test@gmail.com,
 		“Password” : “test123”,
-}
-]`
+      }
+]
+```
 
 
 # User Sign Up
@@ -29,14 +31,16 @@ Possible Response status: 200 (OK), 400 (Bad Request), 404 (Not found)
 
 Example: `(Status 200)`
 
-`[
-{
+```
+[
+        {
 		“FirstName”: “John”,
 		“LastName” : “Doe”,
 		“Password” : “ JohnDoe123”,
 		“Email” : Johndoe@gmail.com,
 	}
-]`
+]
+```
 
 # User Profile
 
@@ -50,14 +54,16 @@ Possible Response status: 200 (OK), 400 (Bad Request), 404 (Not found)
 
 Example: `(Status 200)`
 
-`[
-{
+```
+[
+       {
 		“FirstName”: “John”,
 		“LastName” : “Doe”,
 		“Password” : “ JohnDoe123”,
 		“Email” : Johndoe@gmail.com,
 	}
-]`
+]
+```
 
 # Logout
 
