@@ -24,10 +24,10 @@ If you are facing any issues with connections to the backend install [this](http
 
 ## To run cypress testing for frontend 
 To install cypress on your local environment refer 
-
+[this](https://chrome.google.com/webstore/detail/allow-cors-access-control/lhobafahddgcelffkeicbaginigeejlf)
 * `cd covid-tracker`
 * `npx cypress open`
-https://docs.cypress.io/guides/getting-started/installing-cypress#What-you-ll-learn
+
 ## To run unit tests for backend
 * `cd api`
 * `go test`
