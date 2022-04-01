@@ -23,7 +23,11 @@ Once you have both Go and GCC installed run the following commands in a terminal
 If you are facing any issues with connections to the backend install [this](https://chrome.google.com/webstore/detail/allow-cors-access-control/lhobafahddgcelffkeicbaginigeejlf) plugin to your chromium browser.
 
 ## To run cypress testing for frontend 
+To install cypress on your local environment refer 
 
-
+* `cd covid-tracker`
+* `npx cypress open`
+https://docs.cypress.io/guides/getting-started/installing-cypress#What-you-ll-learn
 ## To run unit tests for backend
-
+* `cd api`
+* `go test`
