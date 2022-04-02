@@ -76,3 +76,100 @@ Possible Response status: 200 (OK), 400 (Bad Request)
 Description: This api removes current http cookies locally. It logs out current user and allow new login.
 
 
+# Get code after booking
+
+`URL:<base_url>/v1/code`
+
+Request Method: `GET`
+
+Description: array of JSON objects that gives a randomly generated code to front end. This code will be displayed after user successfully booked vaccination.
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not Found)`
+
+Example: `(Status 200)`
+
+```
+[
+{
+		“Search”:”123456”,
+}
+]
+```
+
+
+# Display Certificate information
+
+`URL: <base_url>/v1/displayCert`
+
+Request Method: `GET`
+
+Description: Array of JSON objects that contains first name, last name, password, email address, vaccine name, dose num, zip code, state and search code. Server will return this information to front end for vaccine certification.
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not found)`
+
+`Example: (Status 200)`
+
+```
+[
+{
+		“FirstName”: “John”,
+		“LastName” : “Doe”,
+		“Password” : “ JohnDoe123”,
+		“Email” : Johndoe@gmail.com,
+		“SSN”: “8865”,
+		“BirthDate”: “Mar 31 1989”,
+		“Vaccine_Name”: "Pfizer",
+		“Vaccine_Num”: 1,
+		“State”: "Florida",
+		“Zip_Code”: 32835,
+
+}
+]
+```
+
+# User Profile
+
+`URL:<base_url>/v1/updateUser`
+
+Request Method: `POST`
+
+Description: Array of JSON objects that updates single user with all its necessary data (first name, last name, password and email). After server receives these data, it will update on database at the same time. These data will be displayed on user profile page.
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not found)`
+
+`Example: (Status 200)`
+
+```[
+{
+		“FirstName”: “John”,
+		“LastName” : “Doe”,
+		“Password” : “ JohnDoe123”,
+		“Email” : Johndoe@gmail.com,
+	          “SSN”: “8865”,
+		“BirthDate”: “Mar 31 1989”,
+
+}
+]
+```
+
+# Delete Vaccination Booking 
+
+`URL:<base_url>/v1/deleteBooking`
+
+Request Method: `POST`
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`
+
+Description: This API deletes booking information when user wants to cancel booking. Server will get a vaccine ID from front end. This booking information will reappear on available booking list after its done.
+
+```
+Example:
+[
+{
+		ID:         id,
+}
+]
+```
+
+
+
