@@ -75,3 +75,74 @@ Request Method: `GET`
 Possible Response status: `200, 404`
 
 Description: This is a backend test to see if the server is running correctly. 
+
+# Check if user is logged in or not for booking vaccination
+
+`URL: <base_url>/v1/receive`
+
+Request Method: `POST`
+
+Description : Response format: array of JSON objects that contains an email. 
+
+This API is used to check if user is signed in or not; If user is signed in, this email will not be empty, thus it allows user to book vaccination; if not, this email will be empty, return “user not found”.
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not Found)`
+
+```
+Example: (Status 200):
+
+[
+{
+		“Email” : test@gmail.com,
+	}
+]
+```
+
+
+# Get user appointment
+
+`URL: <base_url>/v1/appoint`
+
+Request Method: `GET`
+
+Response format: array of JSON objects that contains vaccine ID, Name, Vaccine dose num, state and Zip code.
+ 
+Description: The server will receive user email and user info, then search this information in database. After it finds appointment data, return them to front end.
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not found)`
+
+Example: `(Status 200)`
+
+```
+[
+{
+		ID:         id,
+		Name:       "Pfizer",
+		VaccineNum: 1,
+		State:      "Florida",
+		ZipCode:    32835,
+	}
+]
+```
+
+# Search Code for booking
+
+`URL: <base_url>/v1/searchCode`
+
+Request Method: `POST`
+
+Response format: array of JSON objects that contains a 6-digit number (string format). 
+
+Description: This is used for searching appointment information. Once server gets this code, it will search in database to find data.
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not Found)`
+
+Example: `(Status 200)`
+
+```
+[
+{
+		“search”:”123456”,
+	}
+]
+```
