@@ -172,4 +172,50 @@ Example:
 ```
 
 
+# Post Admin login information
 
+`URL: <base_url>/v1/AdminLogin`
+
+Request Method: `POST`
+
+Response format: array of JSON objects that contains an email and a password. This is used for admin login. Email and password will go to backend and check with database. 
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not found)`
+
+Example: `(Status 200)`
+```
+[
+{
+		“email” : “admin@covibook.com”,
+		“password” : “123456
+	}
+]
+```
+
+
+
+# Add new Vaccines from admin to database
+
+
+`URL: <base_url>/v1/newvacs`
+
+Request Method: `POST`
+
+Response format: array of JSON objects that contains vaccination information. This is used for admin to put more vaccination data into the database. 
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not found)`
+
+Example: `(Status 200)`
+
+```
+[
+{
+		“num”: 3,
+		“name”: "Pfizer",
+		“vaccineNum”: 1,
+		“state”: "Florida",
+		“zipCode”: “32835”,
+                "Availability: 1",
+	}
+]
+```
