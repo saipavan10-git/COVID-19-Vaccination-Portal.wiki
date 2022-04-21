@@ -150,7 +150,7 @@ Example: `(Status 200)`
 
 # Pass the survey answers from front end to back end
 
-`URL: <base_url>/v1/survey
+`URL: <base_url>/v1/survey`
 
 Request Method: `POST`
 
