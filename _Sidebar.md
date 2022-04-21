@@ -3,4 +3,4 @@
 ## Getting up and running
 * [Steps to run the project](https://github.com/saipavan10-git/COVID-19-Vaccination-Portal/wiki/Steps-to-run-the-project)
 ## Documentation
-* [API Description](https://github.com/saipavan10-git/COVID-19-Vaccination-Portal/wiki/API-Description-Documentation)
+* [Backend API Description](https://github.com/saipavan10-git/COVID-19-Vaccination-Portal/wiki/Backend-API-Documentation)
