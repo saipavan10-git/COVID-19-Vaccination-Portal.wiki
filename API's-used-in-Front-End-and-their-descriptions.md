@@ -146,3 +146,34 @@ Example: `(Status 200)`
 	}
 ]
 ```
+
+
+# Pass the survey answers from front end to back end
+
+`URL: <base_url>/v1/survey
+
+Request Method: `POST`
+
+Response format: array of JSON objects that contains 12 answers to the survey questions from front end. When user click submit, it sends all answers to the database.
+
+Possible Response status: `200 (OK)`, `400 (Bad Request)`, `404 (Not Found)`
+
+Example: `(Status 200)`:
+```
+[
+{
+		“answer1” : “Florida”,
+		“answer2” : “19-25”,
+		“answer3” : “no”,
+		“answer4” : “yes”,
+		“answer5” : “no”,
+		“answer6” : “yes”,
+		“answer7” : “OR”,
+		“answer8” : “no”,
+		“answer9” : “no”,
+		“answer10” : “5”,
+                “answer11” : “5”,
+                “answer12” : “This website is great!”,		
+	}
+]
+```
